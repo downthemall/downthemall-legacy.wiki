@@ -7,6 +7,12 @@ I suggest you have a look at [Setting up an extension development environment](h
 ## Mirror sync
 This mirror should be synced periodically from SVN. However errors may happen from time to time.
 
+## Main Subversion repository
+The main repository is located at https://code.downthemall.net/repos/
+
+## Patches.
+Please see [Creating Patches](https://bugs.downthemall.net/wiki/CreatingPatches)
+
 ## Pull requests
 Feel free to post pull request. But please note that due to the svn2git syncing your commits will be rewritten.
 
